@@ -3,7 +3,7 @@
 Accounting, inventory and GST billing for small Indian businesses — a desktop
 application with real double-entry books underneath.
 
-**[→ View the full walkthrough](https://nandankabra.github.io/erpdemo/)**
+**[→ View the full walkthrough](https://demoerp-one.vercel.app/)**
 
 This repository is the product walkthrough. Every screenshot below is a live
 capture of the running application, populated with a sample trading company.
